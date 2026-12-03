@@ -1,0 +1,81 @@
+body {
+    height: 100%;
+    min-height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+header img {
+    width: 300px;
+    height: 110px;
+}
+
+main {
+    padding: 2rem;
+    flex: 1;
+}
+
+fieldset {
+    background-color: #F4F1ED;
+    color: firebrick;
+    border-color: darkgoldenrod;
+    border-style: 9px solid;
+    border-radius: 7px;
+    width: 400px;
+}
+
+legend {
+    color: darkblue;
+    font-style: bold;
+}
+
+.elemento-formulario {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.elemento-formulario-imagen {
+    display: flex;
+    flex-direction: column;
+}
+
+.botones {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+
+footer h3 {
+    color: #f7c600;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer img {
+    width: 48px;
+    height: 48px;
+}

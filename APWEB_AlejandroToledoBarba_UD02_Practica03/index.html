@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Alejandro Toledo">
+        <link rel="stylesheet" href="/pages/estilos.css">
+        <title>Incidencia de clase</title>
+    </head>
+    <header>
+        <img src="/imagenes/IAT-LOGOTIPO.jpg" alt="logo-alanturing">
+    </header>
+    <body>
+        <main>
+            <form action="/procesarincidencia.php" method="post">
+                <fieldset>
+                    <legend>
+                        <p>Nueva incidencia</p>
+                    </legend>
+                    <div class="elemento-formulario">
+                        <label>Profesor *</label>
+                        <input type="text" placeholder="Ingrese su nombre" required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label>Correo electrónico *</label>
+                        <input type="text" placeholder="Ingrese su correo electrónico" required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label>Departamento *</label>
+                        <select>
+                            <option value="Software">Software</option>
+                            <option value="Desarrollo">Desarrollo</option>
+                            <option value="Hardware">Hardware</option>
+                            <option value="Informática">Informática</option>
+                            <option value="Tester">Tester</option>
+                        </select>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label>Aula *</label>
+                        <input type="number" placeholder="Ingrese su aula" required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label>Día de la incidencia *</label>
+                        <input type="date" placeholder="Ingrese el día de la incidencia" required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label>Hora de la incidencia *</label>
+                        <input type="time" placeholder="Ingrese la hora de la incidencia" required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label>Descripción de la incidencia *</label>
+                        <input type="text" placeholder="Describa la incidencia" required>
+                    </div>
+                    <div class="elemento-formulario-imagen">
+                        <label>Imagen de la incidencia</label>
+                        <p>Ingrese la imagen de la incidencia (opcional)</p>
+                        <input type="file">
+                    </div> 
+                    <div class="botones">
+                        <button type="submit">Enviar incidencia</button>
+                        <button type="reset">Borrar formulario</button>
+                    </div>
+                </fieldset>
+        </main>
+        </form> 
+    </body>
+    <footer>
+        <h3>
+            Síguenos
+        </h3>
+        <div>
+            <a>
+                <img src="/imagenes/icons8-facebook-48.png" alt="foto-facebook">
+            </a>
+            <a>
+                <img src="/imagenes/icons8-instagram-48.png" alt="foto-instagram">
+            </a>
+            <a>
+                <img src="/imagenes/icons8-twitter-48.png" alt="foto-twitter">
+            </a>
+            <a>
+                <img src="/imagenes/icons8-website-48.png" alt="foto-web">
+            </a>
+            <a>
+                <img src="/imagenes/icons8-youtube-48.png" alt="foto-youtube">
+            </a>
+        </div>
+    </footer>
+</html>
