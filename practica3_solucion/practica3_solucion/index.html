@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Ejercicio 1</title>
+</head>
+
+<body>
+
+    <img src="imagenes/IAT-LOGOTIPO.jpg" alt="C.P.I.F.P. Logotipo Alan Turing" />
+
+    <fieldset>
+        <legend> Nueva incidencia </legend>
+
+        <form method="post" action="procesarincidencia.php">
+
+            <label for="name">Profesor *:</label>
+            <input type="text" name="profesor" placeholder="Escribe tu nombre aquí." required />
+            <br><br>
+
+            <label for="correo">Correo electrónico *:</label>
+            <input type="email" name="email" placeholder="Escribe tu correo aquí." required />
+            <br><br>
+
+            <label for="dept">Departamento *: </label>
+            <select name="departamento" required>
+                <option>Informática</option>
+                <option>Electrónica</option>
+                <option>FOL</option>
+                <option>Empresas DUAL</option>
+            </select>
+            <br><br>
+
+            <label for="clase">Aula *:</label>
+            <input type="number" name="aula" placeholder="Indica aquí el aula de la incidencia." required /> 
+            <br><br>
+
+            <label for="day">Día de la incidencia *:</label>
+            <input type="date" name="dia" required /> 
+            <br><br>
+
+            <label for="hour">Hora de la incidencia *:</label>
+            <input type="time" name="hora" required /> 
+            <br><br>
+
+            <label for="descrip">Descripción de la incidencia *:</label>
+            <textarea name="mensaje" required> </textarea> 
+            <br><br>
+
+            <label for="descrip">Imagen de la incidencia (opcional):</label>
+            <input type="file" name="imagen">
+            <br><br>
+
+            <button type="submit">Enviar incidencia</button>
+            <button type="reset">Borrar formulario</button>
+
+        </form>
+
+    </fieldset>
+
+    <br>
+</body>
+
+<footer>
+    <h3>Síguenos</h3>
+    <table>
+        <td>
+            <a href='https://facebook.com/tusitio' target='_blank'><img class="social"
+                    src="imagenes/icons8-facebook-48.png" alt="Facebook" />
+        </td>
+        <td>
+            <a href='https://twitter.com/tusitio' target='_blank'><img class="social"
+                    src="imagenes/icons8-twitter-48.png" alt="Twitter" />
+        </td>
+        <td>
+            <a href='https://instagram.com/tusitio' target='_blank'><img class="social"
+                    src="imagenes/icons8-instagram-48.png" alt="Instagram" />
+        </td>
+        <td>
+            <a href='https://youtube.com/tusitio' target='_blank'><img class="social"
+                    src="imagenes/icons8-youtube-48.png" alt="YouTube" />
+        </td>
+        <td>
+            <a href='https:pagina.com' target='_blank'><img class="social" src="imagenes/icons8-website-48.png"
+                    alt="Página web" />
+        </td>
+    </table>
+</footer>
+
+</html>
